@@ -17,7 +17,7 @@ A user guide with screenshots is available in French: [guide d'utilisation](http
 ## REQUIREMENTS
 
 * Dotclear 2.39
-* PHP 8.1+
+* PHP 8.2+
 * Dotclear admin permissions to configure plugin
 * Dotclear usage,contentadmin permissions to manage polls
 
@@ -37,7 +37,7 @@ Dotclear plugins repository. (See Dotclear's documentation to know how do this)
 Enable plugin and set main options from plugin configuration page.
 
 When enabled you have a menu in main sidebar menu called _Polls manager_
-under "Plugins" group, follow it to manage polls:
+under "Blog" group, follow it to manage polls:
 
 * Create a poll with a title and a description,
 * Add queries from tab _Queries_ of the poll,

@@ -15,7 +15,7 @@ Ce guide explique comment créer des sondages avec l'extension pollsFactory, les
 
 ## Configurer l'extension
 
-Ouvrez le menu **Plugins › Gestionnaire de sondages**, puis le lien de configuration depuis la page des extensions.
+Ouvrez le menu **Blog › Gestionnaire de sondages**, puis le lien de configuration depuis la page des extensions.
 
 ![Configuration de l'extension](img/configuration.png)
 
